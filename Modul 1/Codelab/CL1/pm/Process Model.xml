@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="B85F7CF0-4A3D-4239-9F74-BBEB25BF8981">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 12:43:01 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

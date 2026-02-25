@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="91A70656-8AC9-5794-D554-C865F3E705D9" name="cart">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 13:09:19 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cart_id" id="0C93A9A5-8F05-6BAB-00AC-9E654EB98EF6">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 13:09:31 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="quantity" id="34A826E9-AEA0-9952-96B0-9BFB4A8D2C18">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 13:10:09 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="produk_id" id="DBF32FE5-330A-EF48-6C8B-AAB232FC1A97">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 13:11:22 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="customer_id" id="F606330C-C8EF-957C-A1BD-812A021B038E">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 13:12:40 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="67A1B3AF-E871-8140-C164-A20EDB9E7E3C" name="cart PK">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 13:09:47 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0C93A9A5-8F05-6BAB-00AC-9E654EB98EF6</attributeRef>
+<attributeRef>DBF32FE5-330A-EF48-6C8B-AAB232FC1A97</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

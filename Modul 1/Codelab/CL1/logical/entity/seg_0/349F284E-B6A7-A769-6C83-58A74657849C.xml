@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="349F284E-B6A7-A769-6C83-58A74657849C" name="tb_produk">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 12:44:36 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="produk_id" id="17ECC9F5-35BD-9BEB-0877-01677E06054B">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 12:45:04 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama_produk" id="F6D4F498-7E37-82C9-63DE-3F462D56F9EA">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 12:45:24 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="kategori" id="A378D379-FC68-4990-E65F-F9E959ED3888">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 12:46:14 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="harga" id="084F8B6C-63DE-9A65-7895-C22BEA97D626">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 12:46:38 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tgl_kadaluarsa" id="927E6666-0095-384B-4D98-A763EC20004D">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 12:46:55 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1D2627B8-A0CA-CD3D-75F9-53E82AB9297F" name="tb_produk PK">
+<createdBy>mibra</createdBy>
+<createdTime>2026-02-25 12:45:21 UTC</createdTime>
+<ownerDesignName>CL1</ownerDesignName>
+<engineerTo>
+<item key="77C8E1B4-754A-8D62-46B9-AF8178CFEC99" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>17ECC9F5-35BD-9BEB-0877-01677E06054B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

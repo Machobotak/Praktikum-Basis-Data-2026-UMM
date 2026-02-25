@@ -1,0 +1,38 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="ACBBDAD9-0FAA-97FE-2677-5059C6833740">
+<createdBy>mibra</createdBy>
+<modifiedBy>mibra</modifiedBy>
+<createdTime>2026-02-25 12:44:36 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="349F284E-B6A7-A769-6C83-58A74657849C" otype="Entity" vid="1AAE8C40-82A6-9AFA-5A08-C3E109239706">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="28" y="26" width="135" height="92"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="8237D04F-CC68-6504-892C-DBDBBAF282FE" otype="Entity" vid="E74F84C2-DE2E-F67E-3F68-BC26882AC6B5">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="352" y="26" width="102" height="115"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="91A70656-8AC9-5794-D554-C865F3E705D9" otype="Entity" vid="E5C2EA5D-0BD1-D786-7117-D91AEC3BFACB">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="11" y="151" width="184" height="96"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="A470D452-8E83-28C9-BFB8-CB6D03674F4D" otype="Entity" vid="2A9F4D2A-A315-FCE9-BCFE-F15F7D46635E">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="197" y="25" width="128" height="99"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="F9C727FB-DCD4-3295-1C9B-AF847C0F6E0D" otype="Entity" vid="5053F8D3-0A7C-6438-F278-40C0A86AC2CF">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="238" y="160" width="133" height="81"/>
+</OView>
+</objectViews>
+</Diagram>
